@@ -6,6 +6,14 @@
 
 https://github.com/user-attachments/assets/e5236894-074d-4502-a9bc-b390d4d30232
 
+![FORMA 3D Tactical tab: tracked players as 3D mannequins on a FIFA pitch with tactical drawing tools](docs/images/forma3d_tactical_tab.jpg)
+
+*Tactical tab: players reconstructed on a 105 x 68 m pitch, with IDs, trails and drawing tools.*
+
+![FORMA 3D Mesh tab: SMPL-X body meshes of every player on the pitch](docs/images/forma3d_mesh_tab.jpg)
+
+*Mesh tab: per-player SMPL-X body meshes lifted from broadcast video, viewable from any camera angle.*
+
 **Contents:** [At a glance](#at-a-glance) · [Technical overview](#technical-overview) · [In depth](#in-depth) · [Getting started](#getting-started)
 
 ---
