@@ -47,8 +47,6 @@ https://github.com/user-attachments/assets/e5236894-074d-4502-a9bc-b390d4d30232
 
 #### Tactical Tab
 
-<!-- ![Tactical tab](docs/assets/tactical_tab.png) -->
-
 - Every detected player, goalkeeper, referee, and ball placed as a 3D mannequin on a FIFA 105 × 68 m pitch
 - Mannequin colours match actual detected kit colours — no manual colour picking
 - 3D view synced to source video: scrub the video and mannequins move in real time
@@ -57,16 +55,12 @@ https://github.com/user-attachments/assets/e5236894-074d-4502-a9bc-b390d4d30232
 
 #### Mesh Tab
 
-<!-- ![Mesh tab](docs/assets/mesh_tab.png) -->
-
 - SMPL-X 3D body meshes per player reconstructed from video using GVHMR (SIGGRAPH Asia 2024)
 - Camera presets: Bird's Eye, Broadcast, Sideline, Corner
 - Toggles: Wireframe, Player ID labels, Tilt, Yaw correction
 - Player heading direction tracked from GVHMR's global yaw estimate including backpedalling detection
 
 #### Tactical Drawing Tools
-
-<!-- ![Broadcast tools](docs/assets/broadcast_tools.png) -->
 
 - Draw directly on the 3D pitch plane in the browser
 - **Arrows** — direction indicators with configurable colour, glow, and width
@@ -168,9 +162,6 @@ FORMA 3D is a full-stack football analysis tool. You upload a broadcast clip or 
 
 There are two views. The **Tactical tab** shows mannequins on a 3D pitch, perfectly synced to the source video playback, so you can scrub through the clip and watch players move. The **Mesh tab** replaces mannequins with full 3D SMPL-X bodies — real body shape and pose reconstructed per player per frame — with camera presets, a drawing toolkit for tactical annotations, and MP4 recording.
 
-<!-- DEMO GIF or VIDEO — replace this comment -->
-<!-- ![Pipeline demo](docs/assets/demo.gif) -->
-<!-- Or: [![Watch demo](docs/assets/thumb.png)](https://youtu.be/YOUR_LINK) -->
 
 ### API Reference
 
@@ -305,14 +296,3 @@ Third-party components (PnLCalib, GVHMR, MotionBERT) are vendored as git submodu
 
 ---
 
-<!--
-IMAGES TO ADD — place files in docs/assets/ and uncomment the lines above:
-
-1. docs/assets/banner.png           1280×640  — hero screenshot (Mesh tab recommended)
-2. docs/assets/demo.gif             — short clip: upload → processing → viewer
-3. docs/assets/tactical_tab.png     1280×720  — Tactical tab with mannequins
-4. docs/assets/mesh_tab.png         1280×720  — Mesh tab with SMPL-X bodies
-5. docs/assets/broadcast_tools.png  800×600   — Drawing tools panel with annotations
-6. docs/assets/pipeline_pass1.png   — Pass 1 flowchart (already placed)
-7. docs/assets/pipeline_pass2.png   — Pass 2 flowchart (already placed)
--->
